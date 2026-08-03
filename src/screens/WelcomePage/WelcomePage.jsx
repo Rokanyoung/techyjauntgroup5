@@ -1,36 +1,30 @@
-
 import React from "react";
 import { useNavigate } from "react-router-dom";
-
-
-
+import "../../styles/WelcomePage.css";
 
 function WelcomePage() {
-
   const navigate = useNavigate();
 
-
-  return(
-    <div className="min-h-screen flex flex-col items-center justify-center p-6 bg-gray-50">
-    
-      <div className="max-w-xl w-full bg-white rounded-2xl shadow-xl p-8 text-center space-y-6 border border-gray-100">
+  return (
+    <div className="welcome-container">
+      <div className="welcome-card">
         
-        <span className="inline-block px-3 py-1 text-xl font-semibold tracking-wider text-primary uppercase bg-primary-light rounded-full">
+        <span className="welcome-badge">
           Techy Jaunt Group 5
         </span>
 
-        <h1 className="text-3xl sm:text-4xl font-extrabold text-brand-neutral-900 tracking-tight">
+        <h1 className="welcome-title">
           Welcome to Our Solution Creating Platform
         </h1>
 
-        <p className="text-gray-600 text-base leading-relaxed">
+        <p className="welcome-description">
           We are working on a solution platform for artisans to connect to unlimited members who need their skills and get paid awesomely with both users and artisans protected from any kind of risk.
         </p>
 
-        <div className="pt-4">
+        <div className="welcome-action-container">
           <button
             onClick={() => navigate('/signuploginpage')}
-            className="w-full sm:w-auto px-6 py-3 bg-[#241585] hover:bg-[#111111] text-white font-medium rounded-xl shadow-md hover:shadow-lg transition-all duration-200 cursor-pointer"
+            className="welcome-button"
           >
             Get Started &rarr;
           </button>

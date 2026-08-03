@@ -1,0 +1,9 @@
+:root {
+  --bg-color: #f9fafb;
+  --card-bg-color: #d5f1f5;
+  --button-color: #241585;
+  --title-color: #410215;
+  --in-card-color: #50b99f;
+  --gray-fill: #4b5563;
+  --boxshadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}

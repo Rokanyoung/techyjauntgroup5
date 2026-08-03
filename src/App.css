@@ -1,1 +1,79 @@
-@import "tailwindcss";
+.app-container {
+  min-height: 100vh;
+  background-color: #f9fafb;
+  font-family: system-ui, sans-serif;
+}
+
+.nav-index-container {
+  padding: 1.5rem;
+  max-width: 32rem;
+  margin: 0 auto;
+}
+
+.nav-index-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 1rem;
+}
+
+.nav-index-list {
+  list-style: none;
+  padding: 1rem;
+  margin: 0;
+  background-color: #ffffff;
+  border-radius: 0.5rem;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+.nav-index-list li {
+  margin-bottom: 0.5rem;
+}
+
+.nav-index-list li:last-child {
+  margin-bottom: 0;
+}
+
+.nav-link {
+  color: #2563eb;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.nav-link:hover {
+  text-decoration: underline;
+}
+
+.stub-card {
+  padding: 1.5rem;
+  max-width: 28rem;
+  margin: 2.5rem auto 0 auto;
+  background-color: #ffffff;
+  border-radius: 0.75rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+  text-align: center;
+}
+
+.stub-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #111827;
+  margin-bottom: 0.5rem;
+}
+
+.stub-text {
+  color: #6b7280;
+  font-size: 0.875rem;
+  margin-bottom: 1rem;
+}
+
+.stub-link {
+  display: inline-block;
+  color: #2563eb;
+  font-weight: 500;
+  text-decoration: none;
+}
+
+.stub-link:hover {
+  text-decoration: underline;
+}

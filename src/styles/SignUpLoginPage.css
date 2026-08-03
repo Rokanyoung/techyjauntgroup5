@@ -1,0 +1,40 @@
+
+.login-container{
+    color: var(--button-color);
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.login-title {
+  font-family: "poppins", sans-serif;
+  font-size: 1.8rem;
+}
+
+.log-btn{
+    font-size: 20px;
+    cursor: pointer;
+    color: var(--button-color);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    width: 600px;
+    gap: 8px;
+    height: 150px;
+    border: 1px solid var(--button-color);
+}
+
+.log-btn:hover{
+    background-color: var(--button-color);
+    transition: transform 0.3s ease, background-color 0.3s ease, color 0.3s ease;
+    color: var(--bg-color);
+    transform: translateY(4px);
+    transition: .5s;
+}
+.icon:hover{
+    color: var(--bg-color);
+}
